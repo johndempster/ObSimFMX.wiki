@@ -1,6 +1,6 @@
 The OBSIM (Organ Bath SIMulation) program simulates a classical, in vitro, pharmacological experiment using one of five different types of tissue: guinea pig ileum, rabbit jejunum, chick biventer cervisis, rat artery and rat phrenic nerve-hemidiaphragm. 
 
-
+![image](https://user-images.githubusercontent.com/3098042/171186599-938101a9-d694-4298-8775-6e1ca1b21077.png)
 
 In vitro, pharmacological experiments on isolated organs or tissues provide a means of discovering or quantifying the effects of drugs on specific tissues before their application in humans or in living animals. The properties of most drugs currently in use were elucidated using this method and, in vitro, experiments continue to be an essential stage in the drug discovery process.
 
