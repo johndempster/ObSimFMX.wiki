@@ -1,4 +1,4 @@
-The OBSIM (Organ Bath SIMulation) program simulates a classical, in vitro, pharmacological experiment using one of five different types of tissue: guinea pig ileum, rabbit jejunum, chick biventer cervisis, rat artery and rat phrenic nerve-hemidiaphragm. 
+The OBSIM (Organ Bath SIMulation) program simulates a classical, in vitro, pharmacological experiment using one of five different types of tissue: guinea pig ileum, rabbit jejunum, chick biventer cervicis, rat artery and rat phrenic nerve-hemidiaphragm. 
 
 ![image](https://user-images.githubusercontent.com/3098042/171186599-938101a9-d694-4298-8775-6e1ca1b21077.png)
 
